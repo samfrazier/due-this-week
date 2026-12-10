@@ -19,7 +19,7 @@ Due This Week is free in every major browser:
 | Browser | Get it |
 |---|---|
 | **Microsoft Edge** | [![Get it from Microsoft Edge Add-ons](.github/badges/edge.svg)](https://microsoftedge.microsoft.com/addons/detail/nmdnkggpmjibggdmfkfohljgahbemckc) |
-| **Google Chrome** (also Brave, Opera, Vivaldi) | Chrome Web Store: *in review, coming soon* |
+| **Google Chrome** (also Brave, Opera, Vivaldi) | [![Available in the Chrome Web Store](.github/badges/chrome.svg)](https://chromewebstore.google.com/detail/ipbbmlolhahkemkecomlmmhhopfahmnb) |
 | **Mozilla Firefox** (desktop and Android) | [![Get the add-on for Firefox](.github/badges/firefox.svg)](https://addons.mozilla.org/firefox/addon/due-this-week/) |
 | **Safari** (Mac) | [![Download on the Mac App Store](.github/badges/mac-app-store.svg)](https://apps.apple.com/app/id6834720024) |
 
